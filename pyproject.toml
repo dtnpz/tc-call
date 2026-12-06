@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tc-call"
+version = "0.1.0"
+description = "TC v2 Next.js App Router JSON-LD metadata extractor plugin"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Unlicense"}
+
+[tool.setuptools.packages.find]
+include = ["yt_dlp_plugins*"]
+namespaces = true
